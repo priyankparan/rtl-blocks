@@ -1,0 +1,10 @@
+# Simulation & synthesis artifacts
+sim/*
+!sim/.gitkeep
+*.vcd
+*.fst
+*.out
+*.vvp
+obj_dir/
+build/
+.cache/

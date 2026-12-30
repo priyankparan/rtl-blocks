@@ -1,0 +1,12 @@
+build/
+sim_build/
+*.out
+*.vvp
+*.vcd
+*.fst
+*.lxt
+*.log
+*.tmp
+__pycache__/
+*.pyc
+.DS_Store
